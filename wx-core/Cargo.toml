@@ -9,13 +9,13 @@ license = "MIT"
 
 [features]
 vendored = [
-    "wxrust-config/vendored",
+    #    "wxrust-config/vendored",
 ]
 
 [dependencies]
-wx-base = { version = "0.0.1-alpha", package = "wxrust-base" }
-# wx-base = { path = "../wx-base", package="wxrust-base" }
+#wx-base = { version = "0.0.1-alpha", package = "wxrust-base" }
+wx-base = { path = "../wx-base", package = "wxrust-base" }
 
 [build-dependencies]
-cc = "1.0.72"
-wxrust-config = "0.0.1-alpha2"
+cc = "1.2.44"
+wxrust-config = { path = "../wxrust-config", package = "wxrust-config" }

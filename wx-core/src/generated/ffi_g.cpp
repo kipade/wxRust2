@@ -129,9 +129,9 @@ wxClassInfo *wxGIFHandler_CLASSINFO() {
 wxGIFHandler *wxGIFHandler_new() {
     return new wxGIFHandler();
 }
-bool wxGIFHandler_SaveAnimation(wxGIFHandler * self, const wxImageArray * images, wxOutputStream * stream, bool verbose, int delay_milli_secs) {
+/*bool wxGIFHandler_SaveAnimation(wxGIFHandler * self, const wxImageArray * images, wxOutputStream * stream, bool verbose, int delay_milli_secs) {
     return self->SaveAnimation(*images, stream, verbose, delay_milli_secs);
-}
+}*/
 
 // CLASS: wxGauge
 wxClassInfo *wxGauge_CLASSINFO() {
@@ -1121,4 +1121,3 @@ void wxGridUpdateLocker_Create(wxGridUpdateLocker * self, wxGrid * grid) {
 }
 
 } // extern "C"
-
